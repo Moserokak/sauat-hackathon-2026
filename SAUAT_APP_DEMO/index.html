@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f9fa">
+  <title>SAUAT — Оқы да дәлелде</title>
+  <meta name="description" content="Читай, выбирай ответ и подтверждай его текстом.">
+  <link rel="stylesheet" href="./comfortable.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <button class="brand" id="homeButton" type="button" aria-label="SAUAT, главная">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" focusable="false">
+            <path class="book-page" d="M5 11c6-3 12-3 19 1v27c-7-4-13-4-19-1z"/>
+            <path class="book-page" d="M43 11c-6-3-12-3-19 1v27c7-4 13-4 19-1z"/>
+            <path class="book-line" d="M10 17c3-1 6-1 9 0M10 22c3-1 6-1 9 0M29 17c3-1 6-1 9 0"/>
+            <path class="evidence-line" d="m29 26 3 3 6-7"/>
+          </svg>
+        </span><span><strong>SAUAT</strong><small>Оқы да дәлелде</small></span>
+      </button>
+      <div class="top-actions">
+        <button class="teacher-link" id="teacherButton" type="button">Учителю</button>
+        <span class="sync-status" id="syncStatus" hidden></span>
+        <button class="account-button" id="accountButton" type="button" hidden>Войти</button>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false">Светлая тема</button>
+        <span class="draft-badge" id="draftBadge">ДЕМО · DRAFT</span>
+        <div class="language-switch" role="group" aria-label="Язык">
+          <button type="button" data-lang="kk">ҚАЗ</button>
+          <button type="button" data-lang="ru">РУС</button>
+        </div>
+      </div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer class="footer"><span>SAUAT · Оқы да дәлелде</span><span id="footerNote"></span></footer>
+  </div>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
